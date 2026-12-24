@@ -38,3 +38,42 @@ dialog.addEventListener('close',()=>{if(lastTrigger&&document.contains(lastTrigg
 const menu=document.querySelector('.menu-toggle'),nav=document.getElementById('nav');
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
 nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}});
+
+(() => {
+ const hero = document.querySelector('.hero-image');
+ const slides = [...hero.querySelectorAll('.work-slide')];
+ const controls = hero.querySelector('.slide-tools');
+ const [prev, toggle, next] = controls.querySelectorAll('button');
+ const motion = matchMedia('(prefers-reduced-motion: reduce)');
+ let index = 0, timer, playing = !motion.matches, visible = true;
+ function schedule() {
+   clearTimeout(timer);
+   if (playing && visible && !document.hidden && !dialog.open) timer = setTimeout(() => advance(1), 6000);
+   toggle.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow');
+   toggle.querySelector('path').setAttribute('d',playing ? 'M9 5v14M15 5v14' : 'M7 4l12 8-12 8Z');
+ }
+ function advance(direction) {
+   let dest = index;
+   do {
+     dest = (dest + direction + slides.length) % slides.length;
+   } while (dest !== index && !slides[dest].querySelector('img').naturalWidth);
+   if (dest !== index) {
+     slides.forEach((slide,i) => {
+       slide.classList.toggle('outgoing',i === index);
+       slide.classList.toggle('current',i === dest);
+       slide.setAttribute('aria-hidden',String(i !== dest));
+     });
+     index = dest;
+   }
+   schedule();
+ }
+ prev.onclick = () => advance(-1);
+ next.onclick = () => advance(1);
+ toggle.onclick = () => {playing = !playing; schedule()};
+ motion.addEventListener('change', () => {playing = !motion.matches; schedule()});
+ document.addEventListener('visibilitychange',schedule);
+ dialog.addEventListener('close',schedule);
+ new IntersectionObserver(([entry]) => {visible = entry.isIntersecting; schedule()}).observe(hero);
+ controls.hidden = false;
+ schedule();
+})();

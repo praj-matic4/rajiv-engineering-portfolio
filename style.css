@@ -17,3 +17,15 @@
 .evidence-link{align-self:flex-start;font-size:14px;font-weight:700;color:var(--teal);margin-top:auto;padding-top:7px;text-decoration:underline;text-underline-offset:3px}
 .credential-evidence-note{font-size:13px;margin-top:15px}
 @media(max-width:720px){.credential-gallery{grid-template-columns:1fr;gap:13px}.evidence-image{height:220px}.evidence-card-copy{padding:16px}.credential-evidence{margin-top:30px}}
+
+.work-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease-in-out}
+.work-slide.current{opacity:1;z-index:2}
+.work-slide.outgoing{opacity:1;z-index:1;transition:none}
+.work-slide img[src*="pipe-installation"]{object-position:50% top;height:135%}
+.hero-image .work-slide figcaption{background:linear-gradient(transparent,rgba(5,24,36,.87) 70%,#081c2bf5);padding-top:65px}
+.slide-tools:not([hidden]){position:absolute;z-index:3;right:12px;top:12px;display:flex;border-radius:24px;background:#071d29ce;border:1px solid #ffffff47}
+.slide-tools button{display:grid;place-items:center;background:none;border:none;color:white;width:40px;height:40px;border-radius:50%;padding:0}
+.slide-tools button:hover{color:var(--mint);background:#ffffff20}
+.slide-tools svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){.work-slide{transition:none}}
+.work-slide{overflow:hidden}
