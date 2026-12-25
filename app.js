@@ -40,10 +40,9 @@ lastTrigger=trigger;
 const photos = p.photos ? `
   <section class="project-photos" aria-labelledby="photo-heading">
     <h3 id="photo-heading">Project Photos</h3>
-    <p>Selected photos were retouched to remove people, packaging and loose site items.</p>
     ${galleryMarkup(p.photos, 'photo-grid')}
   </section>` : '';
-dialogContent.innerHTML=`<div class="dialog-body"><div class="card-meta">${esc(p.category)} · ${esc(p.place)}</div><h2 id="dialog-title">${esc(p.title)}</h2><p><strong>Role:</strong> ${esc(p.role)}</p><div class="dialog-metrics">${p.metrics.map(([v,l])=>`<div><strong>${esc(v)}</strong><small>${esc(l)}</small></div>`).join('')}</div><h3>Key Contributions</h3><ul>${p.contributions.map(c=>`<li>${esc(c)}</li>`).join('')}</ul>${photos}<h3>Original Work Samples</h3><p>Open any image to inspect the original evidence.</p>${galleryMarkup(p.gallery)}<p class="evidence-note">${esc(p.note)}</p></div>`;
+dialogContent.innerHTML=`<div class="dialog-body"><div class="card-meta">${esc(p.category)} · ${esc(p.place)}</div><h2 id="dialog-title">${esc(p.title)}</h2><p><strong>Role:</strong> ${esc(p.role)}</p><div class="dialog-metrics">${p.metrics.map(([v,l])=>`<div><strong>${esc(v)}</strong><small>${esc(l)}</small></div>`).join('')}</div><h3>Key Contributions</h3><ul>${p.contributions.map(c=>`<li>${esc(c)}</li>`).join('')}</ul>${photos}${galleryMarkup(p.gallery)}<p class="evidence-note">${esc(p.note)}</p></div>`;
 dialog.showModal();dialog.scrollTop=0;
 }
 render();

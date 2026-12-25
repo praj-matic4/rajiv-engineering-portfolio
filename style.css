@@ -157,7 +157,6 @@
 @media (prefers-reduced-motion: reduce) { .work-slide { transition: none } }
 
 .project-photos { margin: 28px 0 }
-.project-photos p { color: var(--muted); font-size: 14px; margin-top: 6px }
 .gallery.photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 .photo-grid figure:first-child { grid-column: 1 / -1 }
 .photo-grid a { display: block }
