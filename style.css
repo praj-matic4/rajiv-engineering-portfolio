@@ -198,3 +198,57 @@
   .work-slide[data-villa="bathroom"] { --focus: 40% 100% }
   .work-slide[data-villa="staircase"] { --focus: 35% 26% }
 }
+
+/* Frame the original drawings without their sheet borders or software toolbars.
+   The opaque backdrop covers the previous photo during the crossfade. */
+.work-slide[data-drawing] {
+  container-type: size;
+  background: linear-gradient(90deg, rgb(var(--ink)) 21%, #839faa 62%, #c7dae0);
+  --size: min(73%, 144cqh);
+  --focus-x: -51%;
+  --focus-y: -50%;
+  --edges: transparent 3%, black 14% 90%, transparent 98%;
+  --paper: transparent 18%, black 22% 81%, transparent 89%;
+}
+.work-slide[data-drawing] img {
+  position: absolute;
+  width: var(--size);
+  height: auto;
+  left: 68%;
+  top: 48%;
+  transform: translate(var(--focus-x), var(--focus-y));
+  mask-image: linear-gradient(90deg, var(--edges)), linear-gradient(var(--paper));
+  mask-composite: intersect;
+  mix-blend-mode: multiply;
+}
+.work-slide[data-drawing="residential"] {
+  --focus-x: -48%;
+  --edges: transparent 5%, black 16% 80%, transparent 94%;
+  --paper: transparent 7%, black 15% 82%, transparent 93%;
+}
+.work-slide[data-drawing="midas"] {
+  --size: min(112%, 212cqh);
+  --focus-x: -56%;
+  --focus-y: -58%;
+  --edges: transparent 15%, black 32% 80%, transparent 97%;
+  --paper: transparent 25%, black 32% 86%, transparent 92%;
+  background: linear-gradient(90deg, rgb(var(--ink)) 21%, #798ea5 68%, #8596ad);
+}
+.work-slide[data-drawing="midas"] img { mix-blend-mode: normal }
+.work-slide[data-drawing="structure-b"] {
+  --size: min(68%, 139cqh);
+  --focus-x: -53%;
+  --edges: transparent 2%, black 11% 93%, transparent 99%;
+}
+@media (max-width: 720px) {
+  .work-slide[data-drawing] {
+    background: linear-gradient(190deg, #afc9d4, #7994a3 25%, rgb(var(--ink)) 53%);
+  }
+  .work-slide[data-drawing] img {
+    left: 59%;
+    top: min(30vw, 23%);
+    width: min(108%, 84cqh);
+  }
+  .work-slide[data-drawing="midas"] img { width: min(175%, 131cqh) }
+  .work-slide[data-drawing="structure-b"] img { width: min(96%, 78cqh) }
+}
