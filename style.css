@@ -286,3 +286,21 @@
   .progress-grid figcaption { font-size: 13px; padding: 8px }
   .project-jumps { gap: 4px 14px }
 }
+
+/* Keep the street view and kitchen full width and group related views in pairs. */
+.project-card[data-project="apartments"] .card-image img { object-position: 50% 54% }
+.apartment-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.apartment-grid figure:first-child, .apartment-grid figure:nth-child(6) { grid-column: 1 / -1 }
+.apartment-grid a { display: block }
+.apartment-grid a:focus-visible { outline-offset: -3px }
+.apartment-grid img { height: auto; aspect-ratio: auto 3/4 }
+.apartment-grid figure:first-child img, .apartment-grid.site-photos img { aspect-ratio: 4/3 }
+.apartment-grid figure:nth-child(6) img { aspect-ratio: 2048/1400 }
+.apartment-grid figure:nth-child(4) img, .apartment-grid figure:nth-child(5) img { aspect-ratio: auto 1/1 }
+.apartment-grid figcaption { color: var(--navy); font-size: 14px; font-weight: 600 }
+.dialog-body:has(.project-jumps) h2 { text-wrap: balance }
+@media (max-width: 600px) {
+  .dialog-body:has(.apartment-grid) .dialog-metrics div:first-child { grid-column: 1 / -1 }
+  .apartment-grid { gap: 12px; grid-template-columns: minmax(0, 1fr) }
+  .apartment-grid figcaption { font-size: 13px }
+}
