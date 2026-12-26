@@ -1,6 +1,6 @@
 'use strict';
 const projects = [
-{id:'estimate',category:'Estimating',filters:['Estimating','Planning','Site Delivery'],title:'Two-Storey Residential Staycation Villa with Swimming Pool',place:'Lucena City, Philippines',image:'villa/street.webp',photos:[
+{id:'estimate',category:'Estimating',filters:['Estimating','Planning','Site Delivery','Procurement'],title:'Two-Storey Residential Staycation Villa with Swimming Pool',place:'Lucena City, Philippines',image:'villa/street.webp',photos:[
   ['villa/entrance.webp','Front entrance and courtyard'],
   ['villa/pool.webp','Mosaic-tiled swimming pool'],
   ['villa/staircase.webp','Timber and steel staircase'],
@@ -8,7 +8,41 @@ const projects = [
   ['villa/bathroom.webp','Bathroom fittings and tilework'],
   ['villa/joinery.webp','Built-in wardrobe and floating cabinet'],
   ['villa/street.webp','Street view of the villa']
-],summary:"As Assistant Project Manager, I prepared the estimate and supervised a 14-person crew and five subcontractor teams through handover of this 215 m² villa.",stat:"₱3.06M estimate · Handed over October 2026",role:"Assistant Project Manager · Site Supervision and Estimating",metrics:[["215 m²","Total floor area"],["14","Direct crew members"],["5","Subcontractor teams"],["4 months","Planned time to handover"],["₱3.06M","Construction estimate"],["13","Work packages"]],contributions:["Managed daily site decisions, allocated work and sequenced tasks for one general foreman, five skilled workers and eight labourers.","Coordinated five subcontractor teams covering pool construction, electrical work, cabinetry and carpentry, aluminium window installation, and the fabrication and installation of doors and jambs.","Resolved a clash that the submitted plans did not show. A footing extended into the pool excavation, so I coordinated revisions to the footing and the concrete pool wall to account for lateral water pressure.","Prepared a bill of materials and priced 13 work packages using measured quantities and supplier rates. Included labour, overheads and contingency in the estimate.","Rechecked workmanship and removed redundant tasks to limit rework and material waste.","Planned the work around a four-month programme and handed over the completed villa in the final week of October 2026."],gallery:[['residence-photo.jpeg','Actual project photograph'],['estimate-1.jpeg','Bill of materials and cost estimate — extract'],['estimate-2.jpeg','Cost estimate and summary — extract'],['foundation-takeoff.jpeg','Detailed foundation take-off and drawing references']],note:"The ₱3,059,486.21 estimate includes ₱2,122,370 in material and work package allowances. The gallery shows a partial foundation quantity take-off matched to the drawings and the estimate."},
+],
+progress:[
+  ['villa/progress/pool-excavation.webp','23 Jul · Setting out the pool excavation','villa/progress/preview/pool-excavation.webp'],
+  ['villa/progress/slab-edge.webp','23 Jul · Pool excavation beside the slab edge','villa/progress/preview/slab-edge.webp'],
+  ['villa/progress/pool-blockwork.webp','25 Jul · Pool wall blockwork and reinforcement','villa/progress/preview/pool-blockwork.webp'],
+  ['villa/progress/gable-reinforcement.webp','31 Jul · Upper-storey masonry and gable reinforcement','villa/progress/preview/gable-reinforcement.webp'],
+  ['villa/progress/service-lines.webp','1 Sep · Pipework and electrical conduits','villa/progress/preview/service-lines.webp'],
+  ['villa/progress/drainage-pipes.webp','2 Sep · Fitting the drainage branches','villa/progress/preview/drainage-pipes.webp'],
+  ['villa/progress/setting-out.webp','4 Sep · Checking levels against the drawings','villa/progress/preview/setting-out.webp'],
+  ['villa/progress/front-elevation.webp','8 Sep · Front elevation and roofline','villa/progress/preview/front-elevation.webp'],
+  ['villa/progress/courtyard.webp','8 Sep · Exterior finishing around the courtyard','villa/progress/preview/courtyard.webp']
+],
+summary:"As Assistant Project Manager, I set daily targets for a 14-person crew, supervised construction, arranged material deliveries and coordinated five subcontractor teams.",
+stat:"₱3.06M estimate · Handed over October 2026",
+role:"Assistant Project Manager",
+metrics:[
+  ["215 m²","Total floor area"],["14","Direct crew members"],["5","Subcontractor teams"],
+  ["4 months","Planned time to handover"],["₱3.06M","Construction estimate"],["13","Work packages"]
+],
+responsibilities:[
+  ["Project Management", [
+    "I set daily targets with the general foreman, assigned work to five skilled workers and eight labourers, and checked progress before planning the next day’s tasks.",
+    "I coordinated the pool, electrical, carpentry, window and door subcontractors against the four-month programme and tracked costs against the estimate."
+  ]],
+  ["Site Engineering", [
+    "I supervised pool excavation, masonry and drainage installation. I checked dimensions and levels against the drawings and inspected workmanship to prevent rework and material waste.",
+    "A footing extended into the pool excavation, a conflict the drawings did not show. I coordinated revisions to the footing and concrete pool wall to account for lateral water pressure."
+  ]],
+  ["Estimating and Procurement", [
+    "I prepared quantity take-offs and a bill of materials, then priced 13 work packages with allowances for labour, overheads and contingency.",
+    "I checked specifications, compared supplier quotations and scheduled purchases and deliveries for each trade, including cabinetry, aluminium windows, doors and jambs."
+  ]]
+],
+outcome:"We handed over the villa in the final week of October 2026. Construction cost about ₱2.96 million, roughly 3% below the ₱3.06 million estimate.",
+gallery:[['residence-photo.jpeg','Actual project photograph'],['estimate-1.jpeg','Bill of materials and cost estimate — extract'],['estimate-2.jpeg','Cost estimate and summary — extract'],['foundation-takeoff.jpeg','Detailed foundation take-off and drawing references']],note:"The ₱3,059,486.21 estimate includes ₱2,122,370 in material and work package allowances. The gallery shows a partial foundation quantity take-off matched to the drawings and the estimate."},
 {id:'drainage',category:'Site Delivery',filters:['Site Delivery','Planning'],title:'DPWH Road Drainage Construction & Rehabilitation',place:'Tayabas–Mainit–Mauban Road, Quezon',image:'drainage-site-3.jpeg',summary:"Supervised 35 workers and coordinated six units of plant and equipment on a 760 m road section. The crew installed 20 m of culvert pipe in one working day.",stat:"₱43.84M reported project value",role:"Project Engineer",metrics:[["₱43.84M","Reported contract value"],["760 m","Road section length"],["35","Workers supervised"],["20 m","Pipe installed in one day"],["6","Plant and equipment units"],["1","Self-loading transit mixer included"]],contributions:["Supervised trench excavation, precast concrete pipe installation, manhole construction, backfilling, compaction, and footpath, kerb and gutter works.","Allocated daily work with the general foreman, the excavation and culvert installation leads, the manhole cover fabricator and three footpath, kerb and gutter teams.","Coordinated two excavators, two dump trucks, one low-bed truck and one self-loading transit mixer.","Supervised installation of 20 precast concrete culvert sections in one working day. Each section measured 1 m long with a 910 mm internal diameter.","Proposed overtime and additional labour during dry weather to address delays caused by frequent rain near Mount Banahaw.","Corrected culvert levels, footpath preparation methods and footpath levels relative to the road edge. Checked that drainage inlets and manholes functioned as intended.","Prepared daily progress reports, progress claims and material requests. Ordered materials ahead of scheduled work.","Monitored site safety and crew performance and held toolbox talks every other day."],gallery:[['drainage-site-3.jpeg','Construction site evidence'],['dpwh-plan.jpeg','DPWH project drawing extract'],['drainage-site-1.jpeg','Drainage works — site photograph'],['drainage-site-2.jpeg','Site deliveries and works evidence'],['drainage-supervision/pipe-installation.jpg','Drainage pipe installation — supervised site activity'],['drainage-supervision/pipe-placement.jpg','Precast concrete pipe placement'],['drainage-supervision/chamber-masonry.jpg','Drainage chamber masonry and pipe connection'],['drainage-supervision/trench-and-pipe-works.jpg','Trench excavation and pipe installation'],['drainage-supervision/earthworks-and-compaction.jpg','Earthworks and compaction equipment coordination'],['drainage-supervision/roller-compaction.jpg','Compaction works with roller and excavator'],['drainage-supervision/concrete-finishing.webp','Concrete finishing of roadside drainage works']],note:"Tayabas–Mainit–Mauban Road, section S01550LZ. The reported contract value was ₱43,843,432.11. The 20 m figure records one day of installation."},
 {id:'school',category:'Planning',filters:['Planning','Site Delivery'],title:'Four-Classroom School Building',place:'Dolores Central School Annex, Quezon',image:'school-schedule.jpeg',contain:true,summary:'Equipment utilisation schedule supporting planned construction activities and resource allocation.',stat:'120 calendar days planned',role:'Equipment Utilisation Scheduling',metrics:[['120 days','Planned contract duration'],['20','Equipment line items'],['26D00124','Contract identifier']],contributions:['Prepared an equipment utilisation schedule for the planned school construction works.','Allocated equipment requirements against project work periods to support resource planning.','Presented a schedule with defined equipment line items and weekly allocation columns.'],gallery:[['school-schedule.jpeg','Equipment utilisation schedule']],note:'The supplied portfolio identifies this project as ongoing. The programme is a planning sample, not proof of completed performance.'},
 {id:'pmw',category:'Design',filters:['Design'],title:'Precision Metal Works Facility',place:'Island Air Products Corporation, Pasay City',image:'pmw-perspective.jpeg',contain:true,summary:'As-built architectural drawings and electrical fixture placement planning for eight operational buildings.',stat:'1,838.007 m² site · 8 buildings',role:'As-Built Documentation & 3D Modelling',metrics:[['1,838.007 m²','Reported facility site area'],['8','Operational buildings'],['Sep 2025','Start of engagement']],contributions:['Developed as-found architectural documentation of the industrial facility.','Prepared site footprint, floor plans and 3D perspectives representing existing building configurations.','Supported electrical fixture placement planning as part of the documentation scope.'],gallery:[["pmw-perspective.jpeg", "Facility perspective and vicinity map"], ["pmw-footprint.jpeg", "Building footprint and site layout"], ["pmw/sheet-2.webp", "Structure A · Perspective", "pmw/sheet-2-preview.webp"], ["pmw-floorplans.jpeg", "Structure A · Ground and second-floor plans"], ["pmw/sheet-4.webp", "Structure A · Front, rear and side elevations", "pmw/sheet-4-preview.webp"], ["pmw-structure.jpeg", "Structure B · Perspective"], ["pmw/sheet-6.webp", "Structure B · Ground floor plan", "pmw/sheet-6-preview.webp"], ["pmw/sheet-7.webp", "Structure B · Second floor plan", "pmw/sheet-7-preview.webp"], ["pmw/sheet-8.webp", "Structure B · Front and rear elevations", "pmw/sheet-8-preview.webp"], ["pmw/sheet-9.webp", "Structure B · Right and left elevations", "pmw/sheet-9-preview.webp"], ["pmw/sheet-10.webp", "Structure A · Ground and second-floor electrical layouts", "pmw/sheet-10-preview.webp"], ["pmw/sheet-11.webp", "Structure B · Ground floor electrical layout", "pmw/sheet-11-preview.webp"], ["pmw/sheet-12.webp", "Structure B · Second floor electrical layout", "pmw/sheet-12-preview.webp"], ["pmw/facility-12.webp", "PMW Office · Perspective and vicinity map", "pmw/facility-12-preview.webp"], ["pmw/facility-13.webp", "PMW Office · Front, rear and side elevations", "pmw/facility-13-preview.webp"], ["pmw/facility-14.webp", "PMW Office · Ground and second-floor plans", "pmw/facility-14-preview.webp"], ["pmw/facility-15.webp", "PMW Office · Ground and second-floor electrical layouts", "pmw/facility-15-preview.webp"], ["pmw/facility-16.webp", "Diesel Refilling Area · Perspective and vicinity map", "pmw/facility-16-preview.webp"], ["pmw/facility-17.webp", "Diesel Refilling Area · Front, rear and side elevations", "pmw/facility-17-preview.webp"], ["pmw/facility-18.webp", "Diesel Refilling Area · Floor plan and electrical layout", "pmw/facility-18-preview.webp"], ["pmw/facility-19.webp", "Decanting and Stamping Area · Perspective and vicinity map", "pmw/facility-19-preview.webp"], ["pmw/facility-20.webp", "Decanting and Stamping Area · Front, rear and side elevations", "pmw/facility-20-preview.webp"], ["pmw/facility-21.webp", "Decanting and Stamping Area · Floor plan and electrical layout", "pmw/facility-21-preview.webp"], ["pmw/facility-22.webp", "Consumables Storage Facility · Perspective and vicinity map", "pmw/facility-22-preview.webp"], ["pmw/facility-23.webp", "Consumables Storage Facility · Elevations, floor plan and electrical layout", "pmw/facility-23-preview.webp"]],note:'September 2025 – present. The electrical layouts show fixture and outlet locations in Structures A and B, the office, the diesel refilling area, the decanting and stamping area, and the consumables storage facility.'},
@@ -33,17 +67,54 @@ grid.innerHTML=[...projects,...extra].filter(p=>filter==='All'||p.filters.includ
 function galleryMarkup(items, className=''){
   return `<div class="gallery ${className}">${items.map(([f,c,preview=f])=>`<figure><a href="assets/${f}" target="_blank" rel="noopener" aria-label="Open ${esc(c)} in a new tab"><img src="assets/${preview}" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)} ↗</figcaption></a></figure>`).join('')}</div>`;
 }
-function showProject(id,trigger){
-const p=[...projects,...extra].find(x=>x.id===id);
-if(!p)return;
-lastTrigger=trigger;
-const photos = p.photos ? `
+function responsibilitiesMarkup(p) {
+  const list = items => `<ul>${items.map(item => `<li>${esc(item)}</li>`).join('')}</ul>`;
+  if (!p.responsibilities) return `<h3>Key Contributions</h3>${list(p.contributions)}`;
+  return `<div class="project-jumps" role="group" aria-label="Jump to project section">
+    <button type="button" data-jump="progress-heading">Construction photos</button>
+    <button type="button" data-jump="photo-heading">Finished villa</button>
+    <button type="button" data-jump="estimate-heading">Cost estimate</button>
+  </div>
+  ${p.responsibilities.map(([heading, items]) => `<h3>${esc(heading)}</h3>${list(items)}`).join('')}
+  <p class="villa-outcome">${esc(p.outcome)}</p>`;
+}
+function projectGalleries(p) {
+  if (!p.progress) return galleryMarkup(p.gallery);
+  return `<section class="project-photos" aria-labelledby="progress-heading">
+    <h3 id="progress-heading" tabindex="-1">Construction Progress <small>July – September 2026</small></h3>
+    ${galleryMarkup(p.progress, 'progress-grid')}
+  </section>
   <section class="project-photos" aria-labelledby="photo-heading">
-    <h3 id="photo-heading">Project Photos</h3>
+    <h3 id="photo-heading" tabindex="-1">Completed Villa <small>October 2026</small></h3>
     ${galleryMarkup(p.photos, 'photo-grid')}
-  </section>` : '';
-dialogContent.innerHTML=`<div class="dialog-body"><div class="card-meta">${esc(p.category)} · ${esc(p.place)}</div><h2 id="dialog-title">${esc(p.title)}</h2><p><strong>Role:</strong> ${esc(p.role)}</p><div class="dialog-metrics">${p.metrics.map(([v,l])=>`<div><strong>${esc(v)}</strong><small>${esc(l)}</small></div>`).join('')}</div><h3>Key Contributions</h3><ul>${p.contributions.map(c=>`<li>${esc(c)}</li>`).join('')}</ul>${photos}${galleryMarkup(p.gallery)}<p class="evidence-note">${esc(p.note)}</p></div>`;
-dialog.showModal();dialog.scrollTop=0;
+  </section>
+  <section class="project-photos" aria-labelledby="estimate-heading">
+    <h3 id="estimate-heading" tabindex="-1">Cost Estimate and Foundation Take-Off</h3>
+    ${galleryMarkup(p.gallery)}
+  </section>`;
+}
+dialogContent.addEventListener('click', e => {
+  const button = e.target.closest('button[data-jump]');
+  if (!button) return;
+  const heading = document.getElementById(button.dataset.jump);
+  heading.focus({preventScroll: true});
+  heading.scrollIntoView({block: 'start'});
+});
+function showProject(id,trigger){
+  const p=[...projects,...extra].find(x=>x.id===id);
+  if(!p)return;
+  lastTrigger=trigger;
+  dialogContent.innerHTML=`<div class="dialog-body">
+    <div class="card-meta">${esc(p.category)} · ${esc(p.place)}</div>
+    <h2 id="dialog-title">${esc(p.title)}</h2>
+    <p><strong>Role:</strong> ${esc(p.role)}</p>
+    <div class="dialog-metrics">${p.metrics.map(([v,l])=>`<div><strong>${esc(v)}</strong><small>${esc(l)}</small></div>`).join('')}</div>
+    ${responsibilitiesMarkup(p)}
+    ${projectGalleries(p)}
+    <p class="evidence-note">${esc(p.note)}</p>
+  </div>`;
+  dialog.showModal();
+  dialog.scrollTop=0;
 }
 render();
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b)return;document.querySelectorAll('#filters button').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});render(b.dataset.filter);});
