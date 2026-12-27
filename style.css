@@ -309,7 +309,7 @@
 }
 .dialog-body:has(.project-jumps) h2 { text-wrap: balance }
 @media (max-width: 600px) {
-  .dialog-body:has(.apartment-grid) .dialog-metrics div:first-child { grid-column: 1 / -1 }
+  .dialog-body:has(.apartment-grid) .dialog-metrics div:is(:first-child, :last-child) { grid-column: 1 / -1 }
   .apartment-grid, .site-photos { gap: 12px; grid-template-columns: minmax(0, 1fr) }
   .apartment-grid figcaption, .site-photos figcaption { font-size: 13px }
 }

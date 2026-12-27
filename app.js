@@ -57,9 +57,12 @@ gallery:[['residence-photo.jpeg','Actual project photograph'],['estimate-1.jpeg'
   image:'apartments/courtyard-at-night.jpg',
   coverPreview:'apartments/preview/courtyard-at-night.webp',
   summary:'I supervised construction, planned the work and coordinated material purchases for eight apartments. I also signed and sealed the structural plans.',
-  stat:'6 October 2025 – June 2026',
+  stat:'₱10.6M estimate · 6 October 2025 – June 2026',
   role:'Site Engineer, Planner and Procurement Engineer',
-  metrics:[['8','Residential units'],['6 Oct 2025','Start date'],['June 2026','Completion']],
+  metrics:[
+    ['8','Residential units'],['6 Oct 2025','Start date'],['June 2026','Completion'],
+    ['₱10.6M','Estimated cost'],['₱10.4M','Actual cost'],['₱200,000','Below estimate (1.9%)']
+  ],
   contributions:[
     'I signed and sealed the structural plans for the eight-unit apartment building.',
     'I supervised site work and planned the sequence of construction across the units, from earthworks and masonry to interior finishes.',
