@@ -67,7 +67,11 @@ gallery:[['residence-photo.jpeg','Actual project photograph'],['estimate-1.jpeg'
   ],
   sections:[
     {key:'photos', id:'photo-heading', label:'Finished apartments', title:'Completed Apartments', date:'June 2026', layout:'apartment-grid'},
-    {key:'progress', id:'progress-heading', label:'Construction photos', title:'Construction Progress', date:'November 2025', layout:'apartment-grid site-photos'}
+    {id:'progress-heading', label:'Construction photos', title:'Construction Progress', date:'November 2025 – June 2026', groups:[
+      {key:'progress', title:'Ground Floor and Beam Reinforcement', date:'November 2025', layout:'site-photos landscape'},
+      {key:'roof', title:'Roof Framing and Floor Slab', date:'February – March 2026', layout:'site-photos portrait'},
+      {key:'finishes', title:'Stairs and Exterior Finishes', date:'April – June 2026', layout:'site-photos portrait'}
+    ]}
   ],
   photos:[
     ["apartments/street-view.webp","Street view of the two-storey apartment building","apartments/preview/street-view.webp"],
@@ -81,8 +85,28 @@ gallery:[['residence-photo.jpeg','Actual project photograph'],['estimate-1.jpeg'
   ],
   progress:[
     ["apartments/earthworks.webp","18 Nov · Earthworks between ground-floor walls","apartments/preview/earthworks.webp"],
+    ["apartments/ground-floor-crew.webp","18 Nov · Crew working between ground-floor partitions","apartments/preview/ground-floor-crew.webp"],
     ["apartments/site-materials.webp","18 Nov · Blockwork materials and equipment on site","apartments/preview/site-materials.webp"],
-    ["apartments/masonry.webp","20 Nov · Masonry walls and column reinforcement","apartments/preview/masonry.webp"]
+    ["apartments/excavator-and-blocks.webp","18 Nov · Excavator and stacked concrete blocks","apartments/preview/excavator-and-blocks.webp"],
+    ["apartments/masonry.webp","20 Nov · Masonry walls and column reinforcement","apartments/preview/masonry.webp"],
+    ["apartments/beam-shoring.webp","29 Nov · Temporary supports beneath the beam formwork","apartments/preview/beam-shoring.webp"],
+    ["apartments/beam-steel.webp","29 Nov · Crew tying steel reinforcement for the beams","apartments/preview/beam-steel.webp"],
+    ["apartments/beam-overview.webp","29 Nov · Beam reinforcement across the apartment units","apartments/preview/beam-overview.webp"]
+  ],
+  roof:[
+    ["apartments/roof-framing.webp","26 Feb · Steel roof framing above the gable wall","apartments/preview/roof-framing.webp"],
+    ["apartments/gable-render.webp","11 Mar · Rendered gable and exposed roof framing","apartments/preview/gable-render.webp"],
+    ["apartments/floor-slab.webp","24 Mar · Concrete placement over reinforcement and conduits","apartments/preview/floor-slab.webp"],
+    ["apartments/roof-covering.webp","25 Mar · Roof sheeting and fascia in place","apartments/preview/roof-covering.webp"],
+    ["apartments/facade-screen.webp","30 Mar · Vertical screens and soffit installation","apartments/preview/facade-screen.webp"]
+  ],
+  finishes:[
+    ["apartments/concrete-stair.webp","9 Apr · Concrete staircase to the upper walkway","apartments/preview/concrete-stair.webp"],
+    ["apartments/excavation.webp","17 Apr · Excavation with a compact excavator","apartments/preview/excavation.webp"],
+    ["apartments/boundary-wall.webp","29 Apr · Boundary wall and upper walkway railings","apartments/preview/boundary-wall.webp"],
+    ["apartments/front-render.webp","8 May · Ground-floor rendering and entrance columns","apartments/preview/front-render.webp"],
+    ["apartments/courtyard-finishes.webp","13 Jun · Finishing work along the courtyard and entrances","apartments/preview/courtyard-finishes.webp"],
+    ["apartments/front-finishes.webp","17 Jun · Facade painting, cladding and driveway","apartments/preview/front-finishes.webp"]
   ]
 },
 {id:'drainage',category:'Site Delivery',filters:['Site Delivery','Planning'],title:'DPWH Road Drainage Construction & Rehabilitation',place:'Tayabas–Mainit–Mauban Road, Quezon',image:'drainage-site-3.jpeg',summary:"Supervised 35 workers and coordinated six units of plant and equipment on a 760 m road section. The crew installed 20 m of culvert pipe in one working day.",stat:"₱43.84M reported project value",role:"Project Engineer",metrics:[["₱43.84M","Reported contract value"],["760 m","Road section length"],["35","Workers supervised"],["20 m","Pipe installed in one day"],["6","Plant and equipment units"],["1","Self-loading transit mixer included"]],contributions:["Supervised trench excavation, precast concrete pipe installation, manhole construction, backfilling, compaction, and footpath, kerb and gutter works.","Allocated daily work with the general foreman, the excavation and culvert installation leads, the manhole cover fabricator and three footpath, kerb and gutter teams.","Coordinated two excavators, two dump trucks, one low-bed truck and one self-loading transit mixer.","Supervised installation of 20 precast concrete culvert sections in one working day. Each section measured 1 m long with a 910 mm internal diameter.","Proposed overtime and additional labour during dry weather to address delays caused by frequent rain near Mount Banahaw.","Corrected culvert levels, footpath preparation methods and footpath levels relative to the road edge. Checked that drainage inlets and manholes functioned as intended.","Prepared daily progress reports, progress claims and material requests. Ordered materials ahead of scheduled work.","Monitored site safety and crew performance and held toolbox talks every other day."],gallery:[['drainage-site-3.jpeg','Construction site evidence'],['dpwh-plan.jpeg','DPWH project drawing extract'],['drainage-site-1.jpeg','Drainage works — site photograph'],['drainage-site-2.jpeg','Site deliveries and works evidence'],['drainage-supervision/pipe-installation.jpg','Drainage pipe installation — supervised site activity'],['drainage-supervision/pipe-placement.jpg','Precast concrete pipe placement'],['drainage-supervision/chamber-masonry.jpg','Drainage chamber masonry and pipe connection'],['drainage-supervision/trench-and-pipe-works.jpg','Trench excavation and pipe installation'],['drainage-supervision/earthworks-and-compaction.jpg','Earthworks and compaction equipment coordination'],['drainage-supervision/roller-compaction.jpg','Compaction works with roller and excavator'],['drainage-supervision/concrete-finishing.webp','Concrete finishing of roadside drainage works']],note:"Tayabas–Mainit–Mauban Road, section S01550LZ. The reported contract value was ₱43,843,432.11. The 20 m figure records one day of installation."},
@@ -122,7 +146,9 @@ function projectGalleries(p) {
   if (!p.sections) return galleryMarkup(p.gallery);
   return p.sections.map(s => `<section class="project-photos" aria-labelledby="${s.id}">
     <h3 id="${s.id}" tabindex="-1">${esc(s.title)}${s.date ? ` <small>${esc(s.date)}</small>` : ''}</h3>
-    ${galleryMarkup(p[s.key], s.layout)}
+    ${s.groups ? s.groups.map(g => `
+      <h4 class="phase-heading">${esc(g.title)} <small>${esc(g.date)}</small></h4>
+      ${galleryMarkup(p[g.key], g.layout)}`).join('') : galleryMarkup(p[s.key], s.layout)}
   </section>`).join('');
 }
 dialogContent.addEventListener('click', e => {

@@ -291,16 +291,25 @@
 .project-card[data-project="apartments"] .card-image img { object-position: 50% 54% }
 .apartment-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 .apartment-grid figure:first-child, .apartment-grid figure:nth-child(6) { grid-column: 1 / -1 }
-.apartment-grid a { display: block }
-.apartment-grid a:focus-visible { outline-offset: -3px }
-.apartment-grid img { height: auto; aspect-ratio: auto 3/4 }
-.apartment-grid figure:first-child img, .apartment-grid.site-photos img { aspect-ratio: 4/3 }
+.apartment-grid a, .site-photos a { display: block }
+.apartment-grid a:focus-visible, .site-photos a:focus-visible { outline-offset: -3px }
+.apartment-grid img, .site-photos img { height: auto; aspect-ratio: auto 3/4 }
+.apartment-grid figure:first-child img, .site-photos.landscape img { aspect-ratio: 4/3 }
 .apartment-grid figure:nth-child(6) img { aspect-ratio: 2048/1400 }
 .apartment-grid figure:nth-child(4) img, .apartment-grid figure:nth-child(5) img { aspect-ratio: auto 1/1 }
-.apartment-grid figcaption { color: var(--navy); font-size: 14px; font-weight: 600 }
+.apartment-grid figcaption, .site-photos figcaption { color: var(--navy); font-size: 14px; font-weight: 600 }
+.phase-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 12px; margin: 25px 0 0; font-size: 16px; color: var(--navy) }
+.phase-heading small { color: var(--muted); font-size: 14px; font-weight: 500 }
+.site-photos.landscape figure:is(:first-child, :last-child) { grid-column: 1 / -1 }
+@media (min-width: 601px) {
+  .site-photos { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .site-photos.portrait { grid-template-columns: repeat(6, minmax(0, 1fr)) }
+  .site-photos.portrait figure { grid-column: span 3 }
+  .site-photos.portrait:has(figure:last-child:nth-child(odd)) figure:nth-last-child(-n+3) { grid-column: span 2 }
+}
 .dialog-body:has(.project-jumps) h2 { text-wrap: balance }
 @media (max-width: 600px) {
   .dialog-body:has(.apartment-grid) .dialog-metrics div:first-child { grid-column: 1 / -1 }
-  .apartment-grid { gap: 12px; grid-template-columns: minmax(0, 1fr) }
-  .apartment-grid figcaption { font-size: 13px }
+  .apartment-grid, .site-photos { gap: 12px; grid-template-columns: minmax(0, 1fr) }
+  .apartment-grid figcaption, .site-photos figcaption { font-size: 13px }
 }
